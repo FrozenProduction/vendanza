@@ -1,1 +1,3 @@
 vendanza-frontend/admin/assets/vendors/** linguist-vendored
+vendanza-frontend/admin/assets/css/** linguist-vendored
+vendanza-frontend/admin/assets/scss/** linguist-vendored
