@@ -1,5 +1,7 @@
 # Vendanza · Ent'Artes — plataforma de gestão de escola de dança
 
+> **English summary:** Full-stack dance school management platform (Java / Spring Boot + React 19 / Vite + PostgreSQL) with role-based portals for parents/students, teachers, and administration. Built as a university applied project at EST/UPCA.
+
 Aplicação web para gerir uma escola de dança: modalidades e tipos de aula, horários, estúdios,
 inscrições, pagamentos, presenças, inventário e alugueres — com portais separados para encarregados
 de educação, professores e direção.
@@ -10,7 +12,7 @@ Informáticos, Escola Superior de Tecnologia / UPCA, 1.º semestre de 2025/26.
 ## Estado
 
 - **Frontend e backend funcionais** (entrega concluída na unidade curricular).
-- **Demo:** https://vendanza.appwrite.network/ — frontend publicado no Appwrite Sites. A base de dados
+- **Demo:** https://vendanza.vercel.app — frontend publicado online. A base de dados
   **já não está em execução** (os serviços gratuitos usados expiraram e exigiam pagamento), por isso na
   demo o *login* e os dados não funcionam; as páginas carregam.
 - O painel da direção continua em HTML legado (ver *Dívida técnica*).
